@@ -1,4 +1,4 @@
-# Kiwi's Tech Tree Overhaul
+# [Kiwi's Tech Tree Overhaul](https://github.com/hemeac/kiwiTechTree/wiki)
 
 ## Configuration Syntax
 
