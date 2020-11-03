@@ -1,3 +1,3 @@
 # Kiwi's Tech Tree Overhaul
 
-## [Configuration Syntax](/Configuration-Syntax)
+## [Configuration Syntax](/hemeac/kiwiTechTree/wiki/Configuration-Syntax)
