@@ -1,4 +1,4 @@
-# Engine Upgrade Syntax
+# Engine Upgrade Syntax ([BACK](https://github.com/hemeac/kiwiTechTree/wiki/Configuration-Syntax)) ([HOME](https://github.com/hemeac/kiwiTechTree/wiki/))
 
 ## Aerospike Engines (Liquid Fuel)
 ```
