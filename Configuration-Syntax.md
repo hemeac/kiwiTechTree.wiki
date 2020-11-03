@@ -2,7 +2,7 @@
 
 ## Configuration Syntax
 
-### Engine Upgrades
+### [Engine Upgrades](/hemeac/kiwiTechTree/wiki/Engine-Upgrade-Syntax)
 
 ### Spaceplane Systems
 
